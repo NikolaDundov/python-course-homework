@@ -298,11 +298,11 @@
   "ef885615ebf0"
  ],
  "08-errors-and-files/homework.py": [
-  "1d66706c71dc",
-  "41d660d86d8a",
-  "8d8f4d4689a7",
-  "38fe05f6e511",
-  "040d91ace13f"
+  "afc4c77fced1",
+  "e0ba7829be54",
+  "0e04d0994b36",
+  "540870f62781",
+  "0f498dc6dbbb"
  ],
  "08-errors-and-files/practice/task1-safe-convert.py": [
   "b2a56a8aba0f",
@@ -310,31 +310,19 @@
   "3dd12dc432c6",
   "9a9b8117ce0c"
  ],
- "08-errors-and-files/practice/task3-raise-checks.py": [
-  "c6da2af002a5",
-  "40b6f8d6a268",
-  "45b7e640852f",
-  "358ec44e0287",
-  "e65ebc306287"
- ],
- "08-errors-and-files/practice/task4-paths-and-text.py": [
-  "38606e9f6793",
+ "08-errors-and-files/practice/task3-paths-and-text.py": [
+  "565e1b3de22c",
   "0700806a5134",
   "77692dd8ad5c",
   "229f00291240",
   "537d852f4da5"
  ],
- "08-errors-and-files/practice/task5-csv-json.py": [
+ "08-errors-and-files/practice/task4-csv-json.py": [
   "cd20e17b3c8f",
   "12d929e4b4be",
   "66ea047e87eb",
   "2ba08884b4f9",
   "00d524d1aaeb"
- ],
- "08-errors-and-files/practice/task6-excel.py": [
-  "daae26eedef5",
-  "9351f9073f04",
-  "024b0dfaabd0"
  ],
  "09-modules-and-git/homework.py": [
   "bb09f5a8ccdc"
