@@ -298,11 +298,11 @@
   "ef885615ebf0"
  ],
  "08-errors-and-files/homework.py": [
-  "1d66706c71dc",
-  "41d660d86d8a",
-  "8d8f4d4689a7",
-  "38fe05f6e511",
-  "040d91ace13f"
+  "afc4c77fced1",
+  "e0ba7829be54",
+  "0e04d0994b36",
+  "540870f62781",
+  "0f498dc6dbbb"
  ],
  "08-errors-and-files/practice/task1-safe-convert.py": [
   "b2a56a8aba0f",
@@ -310,31 +310,19 @@
   "3dd12dc432c6",
   "9a9b8117ce0c"
  ],
- "08-errors-and-files/practice/task3-raise-checks.py": [
-  "c6da2af002a5",
-  "40b6f8d6a268",
-  "45b7e640852f",
-  "358ec44e0287",
-  "e65ebc306287"
- ],
- "08-errors-and-files/practice/task4-paths-and-text.py": [
-  "38606e9f6793",
+ "08-errors-and-files/practice/task3-paths-and-text.py": [
+  "565e1b3de22c",
   "0700806a5134",
   "77692dd8ad5c",
   "229f00291240",
   "537d852f4da5"
  ],
- "08-errors-and-files/practice/task5-csv-json.py": [
+ "08-errors-and-files/practice/task4-csv-json.py": [
   "cd20e17b3c8f",
   "12d929e4b4be",
   "66ea047e87eb",
   "2ba08884b4f9",
   "00d524d1aaeb"
- ],
- "08-errors-and-files/practice/task6-excel.py": [
-  "daae26eedef5",
-  "9351f9073f04",
-  "024b0dfaabd0"
  ],
  "09-modules-and-git/homework.py": [
   "bb09f5a8ccdc"
@@ -496,137 +484,5 @@
   "4f214e8aa708",
   "0982a04dc458",
   "e15cfb4a95cb"
- ],
- "13-numpy-pandas-intro/homework.py": [
-  "c25d3a0a64fa",
-  "1575e992ba05",
-  "72669848ecdd"
- ],
- "13-numpy-pandas-intro/practice/task1-numpy-arrays.py": [
-  "31859805890d",
-  "233c9114ea0c",
-  "76d4a8f8d105",
-  "4850f008f1f2",
-  "348e5b89aa96",
-  "b9097fd9c08e"
- ],
- "13-numpy-pandas-intro/practice/task3-where-select.py": [
-  "519b1a394528",
-  "f504b60eef86",
-  "75ddb5b7af7f",
-  "3a3b1fc1edb7",
-  "a97c4c34109b"
- ],
- "13-numpy-pandas-intro/practice/task4-read-export.py": [
-  "0aa04fa11e46",
-  "7c61fdd9dd64",
-  "2bcb38fe4b27",
-  "daba14e9d52c"
- ],
- "13-numpy-pandas-intro/practice/task5-profile.py": [
-  "3907a07b4c5e",
-  "acbbaf5a49ca",
-  "77b89cadd3c8",
-  "8d3f361b1cfc",
-  "361dca167868"
- ],
- "13-numpy-pandas-intro/practice/task6-excel-sheets.py": [
-  "2aa824a673ec",
-  "55c6573dbda1",
-  "de25fb8d5c80",
-  "16dad9d19b35",
-  "866ba499704f"
- ],
- "14-pandas-select-aggregate-join/homework.py": [
-  "a1c7f1879807",
-  "b31948361c50",
-  "425751bd3b6c",
-  "4baa6f269f50",
-  "1615036fccd1",
-  "74ab0555d16d"
- ],
- "14-pandas-select-aggregate-join/practice/task1-select.py": [
-  "a16bf3a3d7cd",
-  "b42861c4510c",
-  "c6c9c82237a0",
-  "a494639e4309",
-  "994972b3c478",
-  "78bb6567a445"
- ],
- "14-pandas-select-aggregate-join/practice/task3-new-columns.py": [
-  "30d502839983",
-  "ad444494e273",
-  "341bd665abc0",
-  "5a8d1915c800",
-  "1b7c3c772937"
- ],
- "14-pandas-select-aggregate-join/practice/task4-groupby.py": [
-  "6a195353eabc",
-  "ab3dab58b0bc",
-  "3460ef369f23",
-  "bf959115a428",
-  "415805e767df"
- ],
- "14-pandas-select-aggregate-join/practice/task5-merge.py": [
-  "98b034fdf2a9",
-  "696bcf75e090",
-  "93369a614351",
-  "5ed9784e21c4",
-  "a71583eaab18"
- ],
- "14-pandas-select-aggregate-join/practice/task6-missing.py": [
-  "f1dab0700935",
-  "214c5359f1ca",
-  "7a082ca63589",
-  "8c7a44e8767a"
- ],
- "14-pandas-select-aggregate-join/practice/task7-read-sql.py": [
-  "9abfba22d454",
-  "fbb6075d0246",
-  "1e967047ea63",
-  "622f63cbf8c8"
- ],
- "15-pandas-reports/homework.py": [
-  "36f2e7a95977",
-  "9fa0ada8a211",
-  "747bd781c372"
- ],
- "15-pandas-reports/practice/task1-pivot.py": [
-  "519354998765",
-  "24930f1bea38",
-  "aada6cadc1db",
-  "6012fd2f2f15",
-  "0a329dc55ca1"
- ],
- "15-pandas-reports/practice/task2-dates.py": [
-  "214bfe19a321",
-  "43cb6034c584",
-  "6e93b880f066",
-  "b3c7ce54755b",
-  "994bcc97d969",
-  "ac83772acaa4"
- ],
- "15-pandas-reports/practice/task3-monthly-history.py": [
-  "93152c3ab3af",
-  "ee9f1f2693d4",
-  "9772d9272e5a",
-  "6633cba7a59d",
-  "b03efcf33be2"
- ],
- "15-pandas-reports/practice/task4-migration.py": [
-  "3386f670e290",
-  "2314b513e715",
-  "50e8e4a7e34a",
-  "a712e6c9b1c3",
-  "7e437778f688"
- ],
- "15-pandas-reports/practice/task5-excel-report.py": [
-  "01abec604610",
-  "747bd781c372",
-  "071b1bf8e13d"
- ],
- "15-pandas-reports/practice/task6-chart.py": [
-  "4c195f403097",
-  "1d324fc092f1"
  ]
 }

@@ -69,16 +69,20 @@ In a predict task (`*predict*.py`) you replace each `"?"` with the value you
 expect. It prints `OK`, `WRONG` or `TODO` (not answered yet) - never the real
 result, so run it as often as you like.
 
-## The notebooks (optional)
+## The notebooks
 
-Some sessions also have a notebook, `NN-topic/notebook.ipynb`: short extra tasks
-on the same topics, for practice in Jupyter. Open it in VS Code (or in JupyterLab:
-`jupyter lab` in the terminal, with the virtual environment active) and choose
-the `.venv` kernel (**Select Kernel** > **Python Environments**).
+From lecture 13 (pandas) on, the practice tasks and the homework are notebooks:
+`NN-topic/practice/taskN-*.ipynb` and `NN-topic/homework.ipynb`. Some earlier
+sessions also have an optional notebook, `NN-topic/notebook.ipynb`: short extra
+tasks on the same topics. Open a notebook in VS Code (or in JupyterLab: `jupyter
+lab` in the terminal, with the virtual environment active) and choose the `.venv`
+kernel (**Select Kernel** > **Python Environments**).
 
 - Run the cells from the top with `Shift+Enter` - the **Setup** cell first.
 - Each part has its description, a cell for your code (replace each `None`), and a
   cell with the checks: `OK`, `FAIL` or `TODO`, as in the `.py` tasks.
+- In a predict notebook (`*predict*.ipynb`) you replace each `"?"` with your
+  prediction: `OK`, `WRONG` or `TODO` - never the real value.
 - Some parts show the **expected output**: compare it with what your cell prints.
 - The last cell prints how many checks are OK. Before you trust it: **Restart**
   the kernel and **Run All**.
@@ -111,8 +115,8 @@ nbcheck.py                     the same checks for the notebooks
 .starters.json                 the starter code of each task (check.py uses it for TODO)
 requirements.txt               the libraries of the course (pip install -r requirements.txt)
 data/                          the made-up sample data (loans, clients, rating scale)
-NN-topic/practice/taskN-*.py   practice tasks of lecture NN
-NN-topic/homework.py           homework of lecture NN
+NN-topic/practice/taskN-*.py   practice tasks of lecture NN (.ipynb from lecture 13 on)
+NN-topic/homework.py           homework of lecture NN (.ipynb from lecture 13 on)
 NN-topic/notebook.ipynb        optional notebook of lecture NN (some lectures)
 ```
 
