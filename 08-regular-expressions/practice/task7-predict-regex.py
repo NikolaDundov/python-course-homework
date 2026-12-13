@@ -1,5 +1,5 @@
 # Task 7: predict - regular expressions
-# Run: python 07-text-and-regex/practice/task7-predict-regex.py
+# Run: python 08-regular-expressions/practice/task7-predict-regex.py
 #
 # Replace each "?" with the value you expect, then run the file. It prints OK,
 # WRONG or TODO for each prediction, never the real result: run it as often as

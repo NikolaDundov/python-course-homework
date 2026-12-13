@@ -1,5 +1,5 @@
 # Task 4: clean identifiers
-# Run: python 07-text-and-regex/practice/task4-identifiers.py
+# Run: python 07-text-processing/practice/task4-identifiers.py
 #
 # Each function takes the raw text and returns the clean value, or None if the
 # value cannot be cleaned.

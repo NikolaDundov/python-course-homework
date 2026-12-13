@@ -1,5 +1,5 @@
 # Task 8: validators with fullmatch
-# Run: python 07-text-and-regex/practice/task8-validate.py
+# Run: python 08-regular-expressions/practice/task8-validate.py
 #
 # Write each function with a regular expression and re.fullmatch. Each returns
 # True or False.

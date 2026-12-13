@@ -1,7 +1,7 @@
 # Homework 7, optional: read the comments
-# Run: python 07-text-and-regex/homework2-comments.py
+# Run: python 08-regular-expressions/homework2-comments.py
 #
-# This homework is optional. It needs only sections 7 - 11 of lecture 7
+# This homework is optional. It needs only sections 1 - 5 of lecture 8
 # (re.search, groups, re.sub) and the dictionaries of lecture 6.
 
 import csv

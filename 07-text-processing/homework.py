@@ -1,5 +1,5 @@
 # Homework 7: clean the client register
-# Run: python 07-text-and-regex/homework.py
+# Run: python 07-text-processing/homework.py
 #
 # data/client_register.csv has the 150 clients with messy text fields. Write one
 # function per column (parts 1 - 8). Each function takes the raw text (a str)

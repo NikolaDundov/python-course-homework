@@ -1,9 +1,9 @@
 # Task 12 (Self-study): clean and reformat with re.sub
-# Run: python 07-text-and-regex/practice/task12-sub.py
+# Run: python 08-regular-expressions/practice/task12-sub.py
 #
 # Do this task after you read the Self-study topics "More functions of re"
 # and "Named groups, back-references, a function as the replacement" of
-# lecture 7.
+# lecture 8.
 
 import re
 import sys

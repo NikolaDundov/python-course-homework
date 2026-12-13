@@ -1,5 +1,5 @@
 # Task 10 (Self-study): numbers from text, and back
-# Run: python 07-text-and-regex/practice/task10-amounts.py
+# Run: python 08-regular-expressions/practice/task10-amounts.py
 #
 # Do this task after you read the Self-study topics "Numbers in any format"
 # and "translate: change or delete characters" of lecture 7.

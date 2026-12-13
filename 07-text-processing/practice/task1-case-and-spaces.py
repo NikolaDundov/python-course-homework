@@ -1,5 +1,5 @@
 # Task 1: case and spaces
-# Run: python 07-text-and-regex/practice/task1-case-and-spaces.py
+# Run: python 07-text-processing/practice/task1-case-and-spaces.py
 #
 # Write the functions. Each one takes a string and RETURNS the clean string.
 

@@ -1,5 +1,5 @@
 # Task 3: split and join
-# Run: python 07-text-and-regex/practice/task3-split-join.py
+# Run: python 07-text-processing/practice/task3-split-join.py
 
 import sys
 from pathlib import Path

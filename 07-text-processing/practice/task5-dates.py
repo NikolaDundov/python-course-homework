@@ -1,5 +1,5 @@
 # Task 5: dates from text
-# Run: python 07-text-and-regex/practice/task5-dates.py
+# Run: python 07-text-processing/practice/task5-dates.py
 #
 # In this task a "date" is a datetime.date object, for example date(2026, 9, 30).
 

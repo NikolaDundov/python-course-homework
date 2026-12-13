@@ -1,5 +1,5 @@
 # Task 6: write patterns
-# Run: python 07-text-and-regex/practice/task6-first-patterns.py
+# Run: python 08-regular-expressions/practice/task6-first-patterns.py
 #
 # Give each name a PATTERN (a raw string r"..."). The checks use them with
 # re.fullmatch (the whole text must fit) or re.findall (all matches in a text).

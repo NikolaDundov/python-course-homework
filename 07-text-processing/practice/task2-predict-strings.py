@@ -1,5 +1,5 @@
 # Task 2: predict - string methods
-# Run: python 07-text-and-regex/practice/task2-predict-strings.py
+# Run: python 07-text-processing/practice/task2-predict-strings.py
 #
 # Replace each "?" with the value you expect, then run the file. It prints OK,
 # WRONG or TODO for each prediction, never the real result: run it as often as

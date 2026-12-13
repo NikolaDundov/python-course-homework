@@ -1,8 +1,8 @@
 # Task 11 (Self-study): named groups
-# Run: python 07-text-and-regex/practice/task11-groups.py
+# Run: python 08-regular-expressions/practice/task11-groups.py
 #
 # Do this task after you read the Self-study topic "Named groups,
-# back-references, a function as the replacement" of lecture 7.
+# back-references, a function as the replacement" of lecture 8.
 
 import re
 import sys
