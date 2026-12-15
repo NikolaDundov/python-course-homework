@@ -1,4 +1,4 @@
-client_id,egn,phone,birth_date_declared,application_date,city,egn_clean,egn_valid,sex,phone_clean,phone_type,egn_masked
+client_id,egn,phone,birth_date_declared,application_date,city,egn_clean,egn_valid,gender,phone_clean,phone_type,egn_masked
 C0092,8102242315,0873 118 687,24.02.1981,2024-11-07,Varna,8102242315,True,female,0873118687,mobile,810224****
 C0159,9109030794,+359 89 342 5810,03.09.1991,07.11.2024 16:22,Burgas,9109030794,True,female,0893425810,mobile,910903****
 C0116,8909181289,,18.09.1989,2024-11-09,Pleven,8909181289,True,male,,empty,890918****
